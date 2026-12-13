@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../theme/app_colors.dart';
+import '../../core/theme/app_colors.dart';
 
 /// Clearly labeled sample/demo data used when Android Usage Access is not yet
 /// granted or before the user records live sessions.
